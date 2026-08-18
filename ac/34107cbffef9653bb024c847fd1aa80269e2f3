@@ -1,0 +1,32 @@
+docs/osc-maintenance.md
+  s_3b2e583b7596e6::t_63ec919331b8d7 1-48
+docs/adr/0001-use-supervised-sidecar.md
+  s_3b2e583b7596e6::t_6c0f6daca6b9e8 1-65
+README.md
+  s_3b2e583b7596e6::t_63ec919331b8d7 4-8
+  s_3b2e583b7596e6::t_48d08f94c118dc 3,9
+docs/osc-system-integration.md
+  s_3b2e583b7596e6::t_63ec919331b8d7 1-144
+docs/osc-windows-build.md
+  s_3b2e583b7596e6::t_63ec919331b8d7 1-89
+inc/NullEncoder.h
+  s_3b2e583b7596e6::t_da383475ccc371 72-76
+inc/livevideosource.h
+  s_3b2e583b7596e6::t_9a9b90dd8b8103 116-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "ac34107cbffef9653bb024c847fd1aa80269e2f3",
+  "prompts": {},
+  "sessions": {
+    "s_3b2e583b7596e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a00ef1-d050-7802-b766-2e302c3189da",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Fan Kai <fankai@onero.com>"
+    }
+  }
+}
