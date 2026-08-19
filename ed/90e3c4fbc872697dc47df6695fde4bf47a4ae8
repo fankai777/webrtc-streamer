@@ -1,0 +1,19 @@
+inc/NullEncoder.h
+  s_3b2e583b7596e6::t_4af8fac10ef444 72-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "ed90e3c4fbc872697dc47df6695fde4bf47a4ae8",
+  "prompts": {},
+  "sessions": {
+    "s_3b2e583b7596e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a00ef1-d050-7802-b766-2e302c3189da",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Fan Kai <fankai@onero.com>"
+    }
+  }
+}
